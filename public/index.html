@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Academics | Login</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-body">
+  <div class="login-card">
+    <img src="logo.png" alt="Logo" class="logo-main">
+    <h1>My Academics</h1>
+    <div id="tabs">
+      <button onclick="showTab('login')" class="active">Login</button>
+      <button onclick="showTab('signup')">Sign Up</button>
+    </div>
+
+    <div id="login" class="tab active">
+      <input type="text" id="loginUser" placeholder="Username">
+      <input type="password" id="loginPass" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <p id="loginMsg"></p>
+    </div>
+
+    <div id="signup" class="tab">
+      <input type="text" id="suUser" placeholder="Username">
+      <input type="password" id="suPass" placeholder="Password">
+      <input type="text" id="suName" placeholder="Full Name">
+      <input type="text" id="suCourse" placeholder="Course">
+      <input type="text" id="suRoll" placeholder="Roll No">
+      <label>Upload Photo</label>
+      <input type="file" id="suAvatar" accept="image/*">
+      <button onclick="signup()">Create Account</button>
+      <p id="signupMsg"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
